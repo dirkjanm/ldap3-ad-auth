@@ -1,0 +1,5 @@
+prune BloodHound.py
+prune adidnsdump
+prune krbrelayx
+prune notes
+prune reference

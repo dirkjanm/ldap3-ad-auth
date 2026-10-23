@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ldap3-ad-auth"
+version = "0.1.0"
+description = "Protected AD LDAP authentication for ldap3"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["active directory", "ldap3", "kerberos", "ntlm", "ldap signing", "channel binding"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: System :: Systems Administration :: Authentication/Directory",
+]
+dependencies = [
+    "ldap3==2.9.1",
+    "impacket==0.13.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ldap3_ad_auth*"]
